@@ -1,4 +1,4 @@
-/* Wrapper for centering
+Wrapper for centering
 .login-signup-wrapper {
     display: flex;
     justify-content: center;
@@ -90,4 +90,4 @@
   .signup-toggle a:hover {
     text-decoration: underline;
   }
-   */
+  
