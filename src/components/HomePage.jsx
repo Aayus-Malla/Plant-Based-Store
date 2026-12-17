@@ -52,7 +52,7 @@ function HomePage() {
 
   const newProducts = [
     { id: 10, name: "Spicy Sausages", image: "/images/m10.webp", rating: 5, description: "Spicy vegan sausages with a kick." },
-    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.webp", rating: 4.7, description: "A hearty curry with cauliflower and chickpeas." },
+    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.webp", rating: 4.7, description: "A hearty curry." },
     { id: 12, name: "Burger Patties", image: "/images/m11.webp", rating: 4.7, description: "Burger patties perfect for grilling." }
   ];
 

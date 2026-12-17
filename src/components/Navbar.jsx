@@ -35,10 +35,11 @@ const Navbar = ({ title, aboutText }) => {
 
   return (
     <motion.nav 
-    initial={{ opacity: 0, y: -100 }}
-    animate={{ opacity: 1, y: 0 }}
-    transition={{ duration: 1, ease: 'easeOut' }}
-    className="navbar navbar-expand-lg navbar-light bg-light">
+      initial={{ opacity: 0, y: -100 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 1, ease: 'easeOut' }}
+      className="navbar navbar-expand-lg navbar-light bg-light"
+    >
       <div className="container-fluid">
         {/* Conditionally render the brand based on the current route */}
         {isAdminRoute ? (
@@ -103,20 +104,13 @@ const Navbar = ({ title, aboutText }) => {
               </ul>
             </div>
 
-            {/* Search Bar and Button */}
-            <div className={`mobile-visible ${isMenuVisible ? 'show' : ''}`}>
-              <form className="d-flex" role="search">
-                <input className="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                <button className="btn btn-outline-success" type="submit">Search</button>
-              </form>
-            </div>
-
             {/* Logout Button */}
             {isMenuVisible && (
               <div className="logout-container">
                 <button 
                   onClick={handleLogout} 
-                  className="btn btn-danger">
+                  className="btn btn-danger"
+                >
                   Logout
                 </button>
               </div>
@@ -129,7 +123,8 @@ const Navbar = ({ title, aboutText }) => {
               <div className="logout-container">
                 <button 
                   onClick={handleLogout} 
-                  className="btn btn-danger">
+                  className="btn btn-danger"
+                >
                   Logout
                 </button>
               </div>

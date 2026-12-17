@@ -59,40 +59,11 @@
     color: #1D8348;
   }
   
-  /* Search Bar and Logout Button */
+  /* Navbar Actions */
   .desktop-navbar-actions {
     display: flex;
     align-items: center;
-    gap: 10px; /* Add gap between search bar and button */
     margin-left: auto; /* Push actions to the far right */
-  }
-  
-  .desktop-search-form {
-    display: flex;
-    align-items: center;
-    gap: 10px; /* Add gap between search input and button */
-  }
-  
-  .desktop-search-input {
-    border-radius: 10px;
-    border: 1px solid #ccc;
-    padding: 5px 10px;
-    width: 200px;
-  }
-  
-  .desktop-search-button {
-    border-radius: 10px;
-    padding: 5px 10px;
-    font-size: 0.9rem;
-    background-color: #28a745;
-    color: white;
-    border: 1px solid #28a745;
-    cursor: pointer;
-  }
-  
-  .desktop-search-button:hover {
-    background-color: #218838;
-    border-color: #218838;
   }
   
   /* Logout Button - Align to far right */
@@ -104,7 +75,7 @@
     color: white;
     border: 1px solid #dc3545;
     cursor: pointer;
-    margin-left: 20px; /* Add spacing between search button and logout button */
+    margin-left: 20px;
   }
   
   .desktop-logout-button:hover {

@@ -77,12 +77,8 @@ const DesktopNavbar = ({ title, aboutText }) => {
               </li>
             </ul>
 
-            {/* Search Bar and Logout Button */}
+            {/* Navbar Actions */}
             <div className="desktop-navbar-actions">
-              <form className="desktop-search-form" role="search">
-                <input className="desktop-search-input" type="search" placeholder="Search" aria-label="Search" />
-                <button className="desktop-search-button" type="submit">Search</button>
-              </form>
               {localStorage.getItem('isAuthenticated') && (
                 <button 
                   onClick={handleLogout} 
