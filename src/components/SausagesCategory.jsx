@@ -24,8 +24,8 @@ function SausagesCategory() {
 
   // Filtered product data for the Sausages category
   const products = [
-    { id: 3, name: "Vegan Sausages", image: "/images/m7.png", rating: 4.5, description: "Plant-Based Tasty vegan sausages perfect for any meal." },
-    { id: 10, name: "Spicy Sausages", image: "/images/m10.png", rating: 5, description: "Plant-Based Spicy vegan sausages with a kick and red chilli." },
+    { id: 3, name: "Vegan Sausages", image: "/images/m7.webp", rating: 4.5, description: "Plant-Based Tasty vegan sausages perfect for any meal." },
+    { id: 10, name: "Spicy Sausages", image: "/images/m10.webp", rating: 5, description: "Plant-Based Spicy vegan sausages with a kick and red chilli." },
   ];
 
   return (

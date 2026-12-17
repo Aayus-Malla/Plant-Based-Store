@@ -24,18 +24,18 @@ function Shop() {
 
   // Updated product data with relative image paths
   const products = [
-    { id: 1, name: "Vegan Burger", image: "/images/m5.png.png", rating: 4.5, description: "A delicious vegan burger made with plant-based ingredients." },
-    { id: 2, name: "Plant-Based Burger", image: "/images/m6.png", rating: 5, description: "A juicy plant-based burger packed with flavor." },
-    { id: 3, name: "Vegan Sausages", image: "/images/m7.png", rating: 4.5, description: "Plant-Based Tasty vegan sausages perfect for any meal." },
-    { id: 4, name: "Hot Dogs", image: "/images/m8.png", rating: 5, description: "Classic hot dogs with a vegan twist." },
-    { id: 5, name: "Chick Pea Salad", image: "/images/m12.png", rating: 5, description: "Flavorful curry made with cauliflower & peas." },
-    { id: 6, name: "Vegan Nuggets", image: "/images/m13.png", rating: 4.5, description: "Crunchy and delicious vegan nuggets." },
-    { id: 7, name: "Nut Meat", image: "/images/m15.png", rating: 5, description: "Nut-based meat alternative rich in protein." },
-    { id: 8, name: "Chocolate", image: "/images/m17.png", rating: 5, description: "Rich and creamy vegan chocolate." },
-    { id: 9, name: "Cake", image: "/images/m18.png", rating: 5, description: "Decadent vegan cake for any occasion." },
-    { id: 10, name: "Spicy Sausages", image: "/images/m10.png", rating: 5, description: "Spicy vegan sausages with a kick." },
-    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.png", rating: 4.7, description: "A hearty curry with cauliflower and chickpeas." },
-    { id: 12, name: "Burger Patties", image: "/images/m11.png", rating: 4.7, description: "Burger patties perfect for grilling." }
+    { id: 1, name: "Vegan Burger", image: "/images/m5.webp", rating: 4.5, description: "A delicious vegan burger made with plant-based ingredients." },
+    { id: 2, name: "Plant-Based Burger", image: "/images/m6.webp", rating: 5, description: "A juicy plant-based burger packed with flavor." },
+    { id: 3, name: "Vegan Sausages", image: "/images/m7.webp", rating: 4.5, description: "Plant-Based Tasty vegan sausages perfect for any meal." },
+    { id: 4, name: "Hot Dogs", image: "/images/m8.webp", rating: 5, description: "Classic hot dogs with a vegan twist." },
+    { id: 5, name: "Chick Pea Salad", image: "/images/m12.webp", rating: 5, description: "Flavorful curry made with cauliflower & peas." },
+    { id: 6, name: "Vegan Nuggets", image: "/images/m13.webp", rating: 4.5, description: "Crunchy and delicious vegan nuggets." },
+    { id: 7, name: "Nut Meat", image: "/images/m15.webp", rating: 5, description: "Nut-based meat alternative rich in protein." },
+    { id: 8, name: "Chocolate", image: "/images/m17.webp", rating: 5, description: "Rich and creamy vegan chocolate." },
+    { id: 9, name: "Cake", image: "/images/m18.webp", rating: 5, description: "Decadent vegan cake for any occasion." },
+    { id: 10, name: "Spicy Sausages", image: "/images/m10.webp", rating: 5, description: "Spicy vegan sausages with a kick." },
+    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.webp", rating: 4.7, description: "A hearty curry with cauliflower and chickpeas." },
+    { id: 12, name: "Burger Patties", image: "/images/m11.webp", rating: 4.7, description: "Burger patties perfect for grilling." }
 ];
 
   

@@ -41,9 +41,9 @@ function AboutUs () {
 
           {/* Right Column: Image Section */}
           <Col md={6} className="text-center">
-            <img src="/images/m13.png" alt="Product 1" className="img-fluid" style={{ width: "200px", marginRight: "10px" }} />
-            <img src="/images/m12.png" alt="Product 2" className="img-fluid" style={{ width: "200px", marginRight: "10px" }} />
-            <img src="/images/m18.png" alt="Product 3" className="img-fluid" style={{ width: "200px" }} />
+            <img src="/images/m13.webp" alt="Product 1" className="img-fluid" style={{ width: "200px", marginRight: "10px" }} />
+            <img src="/images/m12.webp" alt="Product 2" className="img-fluid" style={{ width: "200px", marginRight: "10px" }} />
+            <img src="/images/m18.webp" alt="Product 3" className="img-fluid" style={{ width: "200px" }} />
           </Col>
         </Row>
       </Container>

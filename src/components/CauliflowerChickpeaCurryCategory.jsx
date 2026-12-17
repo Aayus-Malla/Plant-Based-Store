@@ -24,7 +24,7 @@ function CauliflowerChickpeaCurryCategory() {
 
   // Filtered product data for the Cauliflower & Chick Pea Curry category
   const products = [
-    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.png", rating: 4.7, description: "A hearty curry with cauliflower and chickpeas." },
+    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.webp", rating: 4.7, description: "A hearty curry with cauliflower and chickpeas." },
   ];
 
   return (

@@ -24,7 +24,7 @@ function CakeCategory() {
 
   // Filtered product data for the Cake category
   const products = [
-    { id: 9, name: "Cake", image: "/images/m18.png", rating: 5, description: "Decadent vegan cake for any occasion." },
+    { id: 9, name: "Cake", image: "/images/m18.webp", rating: 5, description: "Decadent vegan cake for any occasion." },
   ];
 
   return (

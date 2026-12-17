@@ -24,7 +24,7 @@ function ChocolateCategory() {
 
   // Filtered product data for the Chocolate category
   const products = [
-    { id: 8, name: "Chocolate", image: "/images/m17.png", rating: 5, description: "Rich and creamy vegan chocolate." },
+    { id: 8, name: "Chocolate", image: "/images/m17.webp", rating: 5, description: "Rich and creamy vegan chocolate." },
   ];
 
   return (

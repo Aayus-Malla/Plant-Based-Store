@@ -24,9 +24,9 @@ function BurgerCategory() {
 
   // Filtered product data for the Burger category
   const products = [
-    { id: 1, name: "Vegan Burger", image: "/images/m5.png.png", rating: 4.5, description: "A delicious vegan burger made with plant-based ingredients." },
-    { id: 2, name: "Plant-Based Burger", image: "/images/m6.png", rating: 5, description: "A juicy plant-based burger packed with flavor." },
-    { id: 12, name: "Burger Patties", image: "/images/m11.png", rating: 4.7, description: "Plant-Based Burger patties perfect for grilling." }
+    { id: 1, name: "Vegan Burger", image: "/images/m5.webp", rating: 4.5, description: "A delicious vegan burger made with plant-based ingredients." },
+    { id: 2, name: "Plant-Based Burger", image: "/images/m6.webp", rating: 5, description: "A juicy plant-based burger packed with flavor." },
+    { id: 12, name: "Burger Patties", image: "/images/m11.webp", rating: 4.7, description: "Plant-Based Burger patties perfect for grilling." }
   ];
 
   return (

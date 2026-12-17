@@ -45,21 +45,21 @@ function HomePage() {
   };
 
   const products = [
-    { id: 1, name: "Vegan Burger", image: "/images/m5.png.png", rating: 4.5, description: "A delicious vegan burger made with plant-based ingredients." },
-    { id: 2, name: "Plant-Based Burger", image: "/images/m6.png", rating: 5, description: "A juicy plant-based burger packed with flavor." },
-    { id: 3, name: "Vegan Sausages", image: "/images/m7.png", rating: 4.5, description: "Tasty vegan sausages with plant based perfect for any meal." }
+    { id: 1, name: "Vegan Burger", image: "/images/m5.webp", rating: 4.5, description: "A delicious vegan burger made with plant-based ingredients." },
+    { id: 2, name: "Plant-Based Burger", image: "/images/m6.webp", rating: 5, description: "A juicy plant-based burger packed with flavor." },
+    { id: 3, name: "Vegan Sausages", image: "/images/m7.webp", rating: 4.5, description: "Tasty vegan sausages with plant based perfect for any meal." }
   ];
 
   const newProducts = [
-    { id: 10, name: "Spicy Sausages", image: "/images/m10.png", rating: 5, description: "Spicy vegan sausages with a kick." },
-    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.png", rating: 4.7, description: "A hearty curry with cauliflower and chickpeas." },
-    { id: 12, name: "Burger Patties", image: "/images/m11.png", rating: 4.7, description: "Burger patties perfect for grilling." }
+    { id: 10, name: "Spicy Sausages", image: "/images/m10.webp", rating: 5, description: "Spicy vegan sausages with a kick." },
+    { id: 11, name: "Cauliflower & Chick Pea Curry", image: "/images/m9.webp", rating: 4.7, description: "A hearty curry with cauliflower and chickpeas." },
+    { id: 12, name: "Burger Patties", image: "/images/m11.webp", rating: 4.7, description: "Burger patties perfect for grilling." }
   ];
 
   const plantBasedProducts = [
-    { id: 7, name: "Plant-Based Burger", image: "/images/m6.png", protein: "15g", description: "A delicious plant-based burger made with healthy ingredients." },
-    { id: 8, name: "Vegan Nuggets", image: "/images/m13.png", protein: "12g", description: "Tasty and crunchy vegan nuggets for a healthy snack." },
-    { id: 9, name: "Chickpea Salad", image: "/images/m12.png", protein: "18g", description: "A refreshing salad made with chickpeas and fresh veggies." }
+    { id: 7, name: "Plant-Based Burger", image: "/images/m6.webp", protein: "15g", description: "A delicious plant-based burger made with healthy ingredients." },
+    { id: 8, name: "Vegan Nuggets", image: "/images/m13.webp", protein: "12g", description: "Tasty and crunchy vegan nuggets for a healthy snack." },
+    { id: 9, name: "Chickpea Salad", image: "/images/m12.webp", protein: "18g", description: "A refreshing salad made with chickpeas and fresh veggies." }
   ];
 
   const [comments, setComments] = useState([]);

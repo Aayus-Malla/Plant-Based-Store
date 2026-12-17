@@ -24,7 +24,7 @@ function NutMeatCategory() {
 
   // Filtered product data for the Nut Meat category
   const products = [
-    { id: 7, name: "Nut Meat", image: "/images/m15.png", rating: 5, description: "Nut-based meat alternative rich in protein." },
+    { id: 7, name: "Nut Meat", image: "/images/m15.webp", rating: 5, description: "Nut-based meat alternative rich in protein." },
   ];
 
   return (

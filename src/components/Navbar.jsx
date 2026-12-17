@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import PropTypes from 'prop-types';
 import './Navbar.css';
+import { motion } from "framer-motion";
 
 const Navbar = ({ title, aboutText }) => {
   const navigate = useNavigate();
@@ -33,7 +34,11 @@ const Navbar = ({ title, aboutText }) => {
   const isAdminRoute = location.pathname.startsWith('/admin');
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-light bg-light">
+    <motion.nav 
+    initial={{ opacity: 0, y: -100 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 1, ease: 'easeOut' }}
+    className="navbar navbar-expand-lg navbar-light bg-light">
       <div className="container-fluid">
         {/* Conditionally render the brand based on the current route */}
         {isAdminRoute ? (
@@ -132,7 +137,7 @@ const Navbar = ({ title, aboutText }) => {
           </>
         )}
       </div>
-    </nav>
+    </motion.nav>
   );
 };
 

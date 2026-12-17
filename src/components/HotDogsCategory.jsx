@@ -24,7 +24,7 @@ function HotDogsCategory() {
 
   // Filtered product data for the Cake category
   const products = [
-    { id: 4, name: "Hot Dogs", image: "/images/m8.png", rating: 5, description: "Classic hot dogs with a vegan twist."  },
+    { id: 4, name: "Hot Dogs", image: "/images/m8.webp", rating: 5, description: "Classic hot dogs with a vegan twist."  },
   ];
 
   return (

@@ -24,7 +24,7 @@ function ChickPeaSaladCategory() {
 
   // Filtered product data for the Chick Pea Salad category
   const products = [
-    { id: 5, name: "Chick Pea Salad", image: "/images/m12.png", rating: 5, description: "Flavorful curry made with cauliflower & peas." },
+    { id: 5, name: "Chick Pea Salad", image: "/images/m12.webp", rating: 5, description: "Flavorful curry made with cauliflower & peas." },
   ];
 
   return (
