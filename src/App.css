@@ -21,6 +21,20 @@ body {
   transition: background-color 0.3s, color 0.3s;
 }
 
+.app-content {
+  min-height: 100vh;
+}
+
+.app-content-with-navbar {
+  padding-top: 64px;
+}
+
+@media (min-width: 992px) {
+  .app-content-with-navbar {
+    padding-top: 68px;
+  }
+}
+
 .App-header {
   background-color: var(--body-background);
   min-height: 10vh;

@@ -1,9 +1,15 @@
 /* Navbar container */
 .navbar {
-  background-color: var(--body-background);
-  color: var(--body-color);
+  background-color: #ffffff !important;
+  color: #000000;
   transition: background-color 0.3s, color 0.3s;
   padding: 10px 0; /* Add padding for better spacing */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 /* Navbar brand and links */

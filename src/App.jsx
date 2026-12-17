@@ -60,6 +60,7 @@ function Layout() {
 
       {/* AnimatePresence ensures exit animations work */}
       <AnimatePresence mode="wait">
+        <div className={showNavbar ? "app-content app-content-with-navbar" : "app-content"}>
         <Routes location={location} key={location.pathname}>
           <Route path="/" element={isAuthenticated ? <PageTransition><HomePage /></PageTransition> : <Navigate to="/login" />} />
           <Route path="/login" element={<PageTransition><LoginSignup /></PageTransition>} />
@@ -89,6 +90,7 @@ function Layout() {
           <Route path="/admin/order-management" element={isAdmin ? <PageTransition><OrderManagement /></PageTransition> : <Navigate to="/admin/login" />} />
           <Route path="/admin/settings" element={isAdmin ? <PageTransition><Settings /></PageTransition> : <Navigate to="/admin/login" />} />
         </Routes>
+        </div>
       </AnimatePresence>
     </>
   );

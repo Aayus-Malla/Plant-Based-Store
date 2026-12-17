@@ -1,8 +1,14 @@
 /* Desktop Navbar Container */
 .desktop-navbar {
-    background-color: var(--body-background);
-    color: var(--body-color);
+    background-color: #ffffff;
+    color: #000000;
     padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   }
   
   .desktop-navbar-container {
